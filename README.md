@@ -27,7 +27,7 @@ From the repo directory (`(https://github.com/Premchand-007/OSS-AUDIT-24MEI10113
    - `sudo ./script4.sh /var/log/syslog error`
      - If you don’t pass the keyword, it defaults to `error`.
    - `./script5.sh`
-     - It asks 3 questions and writes `manifesto_<username>.txt`
+     - It asks 3 questions and writes `manifesto_premc.txt`
 
 ## Notes (things I ran into)
 
