@@ -11,7 +11,7 @@ I’m **KUNDE PREMCHAND** (`K.PREMCHAND`, reg no `24MEI10113`). I wrote a few sm
 - `script3.sh` - Disk and Permission Auditor for a few common folders
 - `script4.sh` - Log file analyzer (counts keyword matches)
 - `script5.sh` - Open Source Manifesto Generator (interactive)
-- `manifesto_Vedang.txt` - Example output from the manifesto generator
+- `manifesto_prem.txt` - Example output from the manifesto generator
 
 ## How to run the scripts
 
@@ -27,7 +27,7 @@ From the repo directory (`(https://github.com/Premchand-007/OSS-AUDIT-24MEI10113
    - `sudo ./script4.sh /var/log/syslog error`
      - If you don’t pass the keyword, it defaults to `error`.
    - `./script5.sh`
-     - It asks 3 questions and writes `manifesto_premc.txt`
+     - It asks 3 questions and writes `manifesto_<username>.txt`
 
 ## Notes (things I ran into)
 
